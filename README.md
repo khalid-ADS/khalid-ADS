@@ -1,14 +1,19 @@
-# Hi there, I'm Md. Khalid Ibne Hussain 👋
+# Hi, I'm Md. Khalid Ibne Hussain 👋
 
-Data & Operations professional focused on data management, analytics, and public health initiatives.
+Data Operations & Analytics Professional
 
 ---
 
-### 💻 About Me
-* 📊 **Focus:** Data Management, Excel Automation, & Quantitative Analysis
-* 🏥 **Domain:** Public Health, Child Development, & Research
-* 🛠️ **Tools:** Microsoft Excel, Data Cleaning, KoboToolbox
-* 🎯 **Goals:** Streamlining operational workflows and delivering accurate data-driven insights
+### 💻 What I Do
+* 📊 **Data Preparation & Cleaning:** Work extensively with Microsoft Excel to clean, format, and prepare raw data for accurate analysis.
+* 📋 **Data Collection Coordination:** Experience in coordinating fieldwork and supporting data collection efforts.
+* 🎯 **Continuous Learning:** Actively exploring and learning new tools and concepts in data engineering and analytics.
+
+---
+
+### 🛠️ Skills & Tools
+* **Tools:** Microsoft Excel (Formulas & Data Formatting), KoboToolbox
+* **Core Tasks:** Data Cleaning, Fieldwork Coordination, Data Preparation
 
 ---
 
